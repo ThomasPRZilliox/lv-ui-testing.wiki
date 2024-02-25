@@ -20,5 +20,10 @@ Run the following command on your CLI (or venv) to add the package to your Pytho
 pip install lv-ui-testing
 ``` 
 
+# The Framework
 
+The framework is developed in a way that any language could communicate to the User Interface daemon. Presently, it exclusively supports Python, enabling the creation of test scripts using the pyTest framework.
 
+The different methods can be found in the [Python support page](https://github.com/ThomasPRZilliox/lv-ui-testing/wiki/Python-Support).
+
+Some examples are available on the [example page](https://github.com/ThomasPRZilliox/lv-ui-testing/wiki/Examples).

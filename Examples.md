@@ -1,0 +1,49 @@
+# PyTest Examples
+
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [Example 1 - Plot](#example-1-plot)
+- [Example 2 - Value](#example-2-value)
+- [Example 3 - Subpanel](#example-3-subpanel)
+
+<!-- TOC end -->
+
+<!-- TOC --><a name="example-1-plot"></a>
+## Example 1 - Plot
+
+In that first example the Python script (using the pytest framework) will do the following:
+1. Check that the front most VI is "example 1 - plot.vi"
+2. Click on the button "Generate new plots"
+3. Store the new value of the graph
+4. Click again on the button "Generate new plots"
+5. Store the new value of the graph
+6. Compare the two values, the test is passed if they are different.
+
+![example 1 - plot](https://raw.githubusercontent.com/ThomasPRZilliox/lv-ui-testing/main/doc/test_plots.gif)
+
+<!-- TOC --><a name="example-2-value"></a>
+## Example 2 - Value
+
+In that second example the Python script (using the pytest framework) will do the following:
+1. Check that the front most VI is "example 2 - value.vi"
+2. Using the parametrized function of pytest, set a value to control labelled "myNumber"
+3. Then get the value of the control labelled "myNumber" and the boolean indicator "greater"
+4. If the boolean indicator "greater" si TRUE when "myNumber" is > 5,  then the test is passed
+
+
+![example 2 - value](https://raw.githubusercontent.com/ThomasPRZilliox/lv-ui-testing/main/doc/test_values.gif)
+
+<!-- TOC --><a name="example-3-subpanel"></a>
+## Example 3 - Subpanel
+
+In that third example the Python script (using the pytest framework) will do the following:
+1. Check that the front most VI is "eaxample 3 - subpanel.vi"
+2. Click on the Sub Panel 1 control
+3. Check that the supbanel is displaying the appropriate VI (which is similar to example 1)
+4. Repeate the test of example 1
+5. Click on the Sub Panel 2 control
+6. Check that the supbanel is displaying the appropriate VI (which is similar to example 2)
+7. Repeate the test of example 2
+
+![example 3 - Subpanel](https://raw.githubusercontent.com/ThomasPRZilliox/lv-ui-testing/main/doc/test_subpanel.gif)
+

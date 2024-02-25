@@ -11,7 +11,7 @@
 <!-- TOC --><a name="example-1-plot"></a>
 ## Example 1 - Plot
 
-In that first example the Python script (using the pytest framework) will do the following:
+In that first example the [Python script](https://github.com/ThomasPRZilliox/lv-ui-testing/blob/main/src/python/example/example1.py) (using the pytest framework) will do the following:
 1. Check that the front most VI is "example 1 - plot.vi"
 2. Click on the button "Generate new plots"
 3. Store the new value of the graph
@@ -24,7 +24,7 @@ In that first example the Python script (using the pytest framework) will do the
 <!-- TOC --><a name="example-2-value"></a>
 ## Example 2 - Value
 
-In that second example the Python script (using the pytest framework) will do the following:
+In that second example the [Python script](https://github.com/ThomasPRZilliox/lv-ui-testing/blob/main/src/python/example/example2.py) (using the pytest framework) will do the following:
 1. Check that the front most VI is "example 2 - value.vi"
 2. Using the parametrized function of pytest, set a value to control labelled "myNumber"
 3. Then get the value of the control labelled "myNumber" and the boolean indicator "greater"
@@ -36,7 +36,7 @@ In that second example the Python script (using the pytest framework) will do th
 <!-- TOC --><a name="example-3-subpanel"></a>
 ## Example 3 - Subpanel
 
-In that third example the Python script (using the pytest framework) will do the following:
+In that third example the [Python script](https://github.com/ThomasPRZilliox/lv-ui-testing/blob/main/src/python/example/example3.py) (using the pytest framework) will do the following:
 1. Check that the front most VI is "eaxample 3 - subpanel.vi"
 2. Click on the Sub Panel 1 control
 3. Check that the supbanel is displaying the appropriate VI (which is similar to example 1)

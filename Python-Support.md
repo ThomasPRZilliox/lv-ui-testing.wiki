@@ -3,8 +3,10 @@
 ```python
 from lv_ui_testing import ui_testing
 ```
+# 2.x Methods
 
-# Methods
+
+# 1.x Methods
 
 The methods are split into two categories:
 * FMV : the one for the Front Most Vi

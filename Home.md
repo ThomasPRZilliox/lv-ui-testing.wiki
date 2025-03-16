@@ -6,7 +6,7 @@ The objective of this project is to fill a crucial gap by developing a robust te
 
 ## LabVIEW
 
-On the LabVIEW side, you will need to install the package "LabVIEW UI Testing" (link to come when validated by VIPM). Once this is done you will have the following VI added to your function palette:
+On the LabVIEW side, you will need to install the package [LabVIEW UI Testing](https://www.vipm.io/package/thomas_zilliox_lib_labview_ui_testing/). Once this is done you will have the following VI added to your function palette:
 
 ![LabVIEW function palette](https://raw.githubusercontent.com/ThomasPRZilliox/lv-ui-testing/main/doc/vi_package.png)
 

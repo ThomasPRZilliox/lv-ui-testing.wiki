@@ -27,3 +27,42 @@ The framework is developed in a way that any language could communicate to the U
 The different methods can be found in the [Python support page](https://github.com/ThomasPRZilliox/lv-ui-testing/wiki/Python-Support).
 
 Some examples are available on the [example page](https://github.com/ThomasPRZilliox/lv-ui-testing/wiki/Examples).
+
+## How does it work?
+
+The framework supports access to:
+
+* The Front Most VI, i.e. the User Interface (controls and indicators) of the front most window
+* A SubPanel VI, i.e. the VI loaded in a subpanel within the front most VI
+* A SubSubPanel VI, i.e. the VI loaded in a subpanel within the subpanel VI
+
+![Layers](https://raw.githubusercontent.com/ThomasPRZilliox/lv-ui-testing/main/doc/layers.png)
+
+The [shared methods](https://github.com/ThomasPRZilliox/lv-ui-testing/wiki/Python-Support#shared) can be called by the three packages; however, their arguments might differ. For example:
+```
+# Get the VI name of the front most window
+front_most_vi = fmv.get_vi_name()
+
+# Get the VI name of the subpanel called "Sub Panel" (This subpanel should be in the front most window)
+sp_vi = sp.get_vi_name("Sub Panel")
+
+# Get the VI name of the subpanel called "Sub Panel Children" which is contained in another subpanel called
+# "Sub Panel"  (This subpanel should be in the front most window)
+ssp_vi = ssp.get_vi_name("Sub Panel","Sub Panel Children") 
+```
+
+A test can be written using pytest naming convention (test_), for example:
+
+```
+def test_read_string():
+    # Clear string control by clicking on the clear button
+    ssp.click_on_button(control_label="Clear", subpanel_label="Sub Panel", subsubpanel_label="Sub Panel Children")
+
+    # Set the string control to "Hello"
+    ssp.set_value_STR(control_label="String",subpanel_label="Sub Panel",subsubpanel_label="Sub Panel Children",value="Hello")
+ 
+    # Ensure that the value was updated accordingly
+    assert "Hello" == ssp.resolve_value(control_label="String", subpanel_label="Sub Panel", subsubpanel_label="Sub Panel Children")
+```
+
+This test comes from the automatic testing of the framework itself, hence the trivial nature of this test.

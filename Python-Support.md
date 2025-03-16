@@ -42,11 +42,11 @@ ssp_vi = ssp.get_vi_name("Sub Panel","Sub Panel Children")
 |get_value_xml| Return the XML of a control, recommended way to read a cluster|
 |get_vi_name| Get the VI name (of the front most window or loaded in a specific subpanel)|
 |resolve_value| Return the value of a control and parse it to its type for python, for example it will return an U32 if the control is of that type (support Numeric, String, Boolean and Array (of the previous types) controls and indicators)|
-|set_value_STR| Set a string control|
-|set_value_ARR_STR| Set a string array control (for example a tree control)|
-|set_value_DBL| Set a numeric control|
-|set_value_BOOL| Set a boolean control (It will not work if it has a latch mechanism !!)|
 |set_cluster_elem| Set an element of a cluster|
+|set_value_ARR_STR| Set a string array control (for example, a tree control)|
+|set_value_BOOL| Set a boolean control (It will not work if it has a latch mechanism !!)|
+|set_value_DBL| Set a numeric control|
+|set_value_STR| Set a string control|
 
 ## Legacy from 1.x
 Prefer the method `resolve_value` than the following methods:

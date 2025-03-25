@@ -49,7 +49,7 @@ In that third example the [Python script](https://github.com/ThomasPRZilliox/lv-
 ![example 3 - Subpanel](https://raw.githubusercontent.com/ThomasPRZilliox/lv-ui-testing/main/doc/example3.gif)
 
 <!-- TOC --><a name="example-4-string"></a>
-## Example 3 - Subpanel
+## Example 4 - String
 
 In that fourth example the [Python script](https://github.com/ThomasPRZilliox/lv-ui-testing/blob/main/src/python/example/example4.py) (using the pytest framework) will do the following:
 1. Check that the front most VI is "example 4 - string.vi"

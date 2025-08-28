@@ -28,3 +28,6 @@ Feel free to look at the script [test_tabs.py](https://github.com/ThomasPRZillio
 
 It's important to know that tab control might take a bit of time to update in the LabVIEW UI, it's recommended to use the time.sleep() function after selecting a new page.
 
+## Requirements for a build
+As one can see in the [lv-splash-screen](https://github.com/ThomasPRZilliox/lv-splash-screen) some dlls are required for the 0MQ package in order to make a **build**. Make sure to add them to the build spec.
+

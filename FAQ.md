@@ -31,3 +31,16 @@ It's important to know that tab control might take a bit of time to update in th
 ## Requirements for a build
 As one can see in the [lv-splash-screen](https://github.com/ThomasPRZilliox/lv-splash-screen) some dlls are required for the 0MQ package in order to make a **build**. Make sure to add them to the build spec.
 
+Those dll are usually stored in:
+
+```
+C:\Program Files\National Instruments\<LabVIEW version>\vi.lib\addons\zeromq\lib\<windows bitness>
+```
+
+for example:
+
+```
+C:\Program Files\National Instruments\LabVIEW 2021\vi.lib\addons\zeromq\lib\win64
+```
+
+
